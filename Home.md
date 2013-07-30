@@ -11,3 +11,7 @@ planned for the future is:
 - display of images  
 - shortcuts for github checkout / push  
 - shortcuts for npm publish / install  
+
+updates:  
+it finally works in windows (win32 / win64)  
+since i am not able to test much in win, i would apprechiate any test feedback from windows users. thank you!
