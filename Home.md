@@ -13,5 +13,11 @@ planned for the future is:
 - shortcuts for npm publish / install  
 
 updates:  
+  
+2013-07-31:  
+- integrated pegjs debuggeer  
+- added dirty state for changed files  
+  
+  
 it finally works in windows (win32 / win64)  
 since i am not able to test much in win, i would apprechiate any test feedback from windows users. thank you!
