@@ -16,4 +16,5 @@ try to:
 
 - stop / start the server  
 - add a directory / delete a directory (be careful not to delete actually used sources)
-
+  
+the reconnect management survived a day offline in combination with my pc running out of memory. so i assume it is pretty robust. but you are welcome to try and break it ;) 
